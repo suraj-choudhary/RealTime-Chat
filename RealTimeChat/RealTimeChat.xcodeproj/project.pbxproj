@@ -1,0 +1,521 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		103F44BE2ED6615B00610258 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 103F44BA2ED6615B00610258 /* Assets.xcassets */; };
+		103F44BF2ED6615B00610258 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44BB2ED6615B00610258 /* ContentView.swift */; };
+		103F44C02ED6615B00610258 /* RealTimeChatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44BC2ED6615B00610258 /* RealTimeChatApp.swift */; };
+		103F44DC2ED6637F00610258 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D42ED6637F00610258 /* AppContainer.swift */; };
+		103F44DD2ED6637F00610258 /* ChatListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D92ED6637F00610258 /* ChatListView.swift */; };
+		103F44DE2ED6637F00610258 /* ObserveMessagesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D02ED6637F00610258 /* ObserveMessagesUseCase.swift */; };
+		103F44DF2ED6637F00610258 /* Chat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44C92ED6637F00610258 /* Chat.swift */; };
+		103F44E02ED6637F00610258 /* ChatListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D62ED6637F00610258 /* ChatListViewModel.swift */; };
+		103F44E12ED6637F00610258 /* ChatRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44CD2ED6637F00610258 /* ChatRepositoryProtocol.swift */; };
+		103F44E22ED6637F00610258 /* SocketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44C42ED6637F00610258 /* SocketService.swift */; };
+		103F44E32ED6637F00610258 /* SendMessageUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D12ED6637F00610258 /* SendMessageUseCase.swift */; };
+		103F44E42ED6637F00610258 /* ChatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44D82ED6637F00610258 /* ChatDetailView.swift */; };
+		103F44E52ED6637F00610258 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44CA2ED6637F00610258 /* Message.swift */; };
+		103F44E62ED6637F00610258 /* FetchChatsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44CF2ED6637F00610258 /* FetchChatsUseCase.swift */; };
+		103F44E72ED6637F00610258 /* MessageQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44C62ED6637F00610258 /* MessageQueue.swift */; };
+		103F44E82ED6637F00610258 /* ChatRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44C12ED6637F00610258 /* ChatRepository.swift */; };
+		103F44E92ED6637F00610258 /* NetworkReachabilityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44C32ED6637F00610258 /* NetworkReachabilityService.swift */; };
+		103F44EA2ED6637F00610258 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103F44CB2ED6637F00610258 /* NetworkError.swift */; };
+		103F44ED2ED66B1100610258 /* Channels in Frameworks */ = {isa = PBXBuildFile; productRef = 103F44EC2ED66B1100610258 /* Channels */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		103F44AC2ED6615300610258 /* RealTimeChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RealTimeChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		103F44BA2ED6615B00610258 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		103F44BB2ED6615B00610258 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		103F44BC2ED6615B00610258 /* RealTimeChatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealTimeChatApp.swift; sourceTree = "<group>"; };
+		103F44C12ED6637F00610258 /* ChatRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRepository.swift; sourceTree = "<group>"; };
+		103F44C32ED6637F00610258 /* NetworkReachabilityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkReachabilityService.swift; sourceTree = "<group>"; };
+		103F44C42ED6637F00610258 /* SocketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocketService.swift; sourceTree = "<group>"; };
+		103F44C62ED6637F00610258 /* MessageQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageQueue.swift; sourceTree = "<group>"; };
+		103F44C92ED6637F00610258 /* Chat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chat.swift; sourceTree = "<group>"; };
+		103F44CA2ED6637F00610258 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		103F44CB2ED6637F00610258 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		103F44CD2ED6637F00610258 /* ChatRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRepositoryProtocol.swift; sourceTree = "<group>"; };
+		103F44CF2ED6637F00610258 /* FetchChatsUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FetchChatsUseCase.swift; sourceTree = "<group>"; };
+		103F44D02ED6637F00610258 /* ObserveMessagesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObserveMessagesUseCase.swift; sourceTree = "<group>"; };
+		103F44D12ED6637F00610258 /* SendMessageUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SendMessageUseCase.swift; sourceTree = "<group>"; };
+		103F44D42ED6637F00610258 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		103F44D62ED6637F00610258 /* ChatListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListViewModel.swift; sourceTree = "<group>"; };
+		103F44D82ED6637F00610258 /* ChatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatDetailView.swift; sourceTree = "<group>"; };
+		103F44D92ED6637F00610258 /* ChatListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		103F44A92ED6615300610258 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				103F44ED2ED66B1100610258 /* Channels in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		103F44A32ED6615300610258 = {
+			isa = PBXGroup;
+			children = (
+				103F44BD2ED6615B00610258 /* RealTimeChat */,
+				103F44AD2ED6615300610258 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		103F44AD2ED6615300610258 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				103F44AC2ED6615300610258 /* RealTimeChat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		103F44BD2ED6615B00610258 /* RealTimeChat */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C82ED6637F00610258 /* Data */,
+				103F44D32ED6637F00610258 /* Domain */,
+				103F44DB2ED6637F00610258 /* Presentation */,
+				103F44BA2ED6615B00610258 /* Assets.xcassets */,
+				103F44BB2ED6615B00610258 /* ContentView.swift */,
+				103F44BC2ED6615B00610258 /* RealTimeChatApp.swift */,
+			);
+			path = RealTimeChat;
+			sourceTree = "<group>";
+		};
+		103F44C22ED6637F00610258 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C12ED6637F00610258 /* ChatRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		103F44C52ED6637F00610258 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C32ED6637F00610258 /* NetworkReachabilityService.swift */,
+				103F44C42ED6637F00610258 /* SocketService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		103F44C72ED6637F00610258 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C62ED6637F00610258 /* MessageQueue.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		103F44C82ED6637F00610258 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C22ED6637F00610258 /* Repositories */,
+				103F44C52ED6637F00610258 /* Services */,
+				103F44C72ED6637F00610258 /* Storage */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		103F44CC2ED6637F00610258 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				103F44C92ED6637F00610258 /* Chat.swift */,
+				103F44CA2ED6637F00610258 /* Message.swift */,
+				103F44CB2ED6637F00610258 /* NetworkError.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		103F44CE2ED6637F00610258 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				103F44CD2ED6637F00610258 /* ChatRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		103F44D22ED6637F00610258 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				103F44CF2ED6637F00610258 /* FetchChatsUseCase.swift */,
+				103F44D02ED6637F00610258 /* ObserveMessagesUseCase.swift */,
+				103F44D12ED6637F00610258 /* SendMessageUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		103F44D32ED6637F00610258 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				103F44CC2ED6637F00610258 /* Models */,
+				103F44CE2ED6637F00610258 /* Repositories */,
+				103F44D22ED6637F00610258 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		103F44D52ED6637F00610258 /* DependencyInjection */ = {
+			isa = PBXGroup;
+			children = (
+				103F44D42ED6637F00610258 /* AppContainer.swift */,
+			);
+			path = DependencyInjection;
+			sourceTree = "<group>";
+		};
+		103F44D72ED6637F00610258 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				103F44D62ED6637F00610258 /* ChatListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		103F44DA2ED6637F00610258 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				103F44D82ED6637F00610258 /* ChatDetailView.swift */,
+				103F44D92ED6637F00610258 /* ChatListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		103F44DB2ED6637F00610258 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				103F44D52ED6637F00610258 /* DependencyInjection */,
+				103F44D72ED6637F00610258 /* ViewModels */,
+				103F44DA2ED6637F00610258 /* Views */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		103F44AB2ED6615300610258 /* RealTimeChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 103F44B72ED6615400610258 /* Build configuration list for PBXNativeTarget "RealTimeChat" */;
+			buildPhases = (
+				103F44A82ED6615300610258 /* Sources */,
+				103F44A92ED6615300610258 /* Frameworks */,
+				103F44AA2ED6615300610258 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RealTimeChat;
+			packageProductDependencies = (
+				103F44EC2ED66B1100610258 /* Channels */,
+			);
+			productName = RealTimeChat;
+			productReference = 103F44AC2ED6615300610258 /* RealTimeChat.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		103F44A42ED6615300610258 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					103F44AB2ED6615300610258 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 103F44A72ED6615300610258 /* Build configuration list for PBXProject "RealTimeChat" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 103F44A32ED6615300610258;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				103F44EB2ED66B1100610258 /* XCRemoteSwiftPackageReference "swift-websocket-client" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 103F44AD2ED6615300610258 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				103F44AB2ED6615300610258 /* RealTimeChat */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		103F44AA2ED6615300610258 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				103F44BE2ED6615B00610258 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		103F44A82ED6615300610258 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				103F44BF2ED6615B00610258 /* ContentView.swift in Sources */,
+				103F44DC2ED6637F00610258 /* AppContainer.swift in Sources */,
+				103F44DD2ED6637F00610258 /* ChatListView.swift in Sources */,
+				103F44DE2ED6637F00610258 /* ObserveMessagesUseCase.swift in Sources */,
+				103F44DF2ED6637F00610258 /* Chat.swift in Sources */,
+				103F44E02ED6637F00610258 /* ChatListViewModel.swift in Sources */,
+				103F44E12ED6637F00610258 /* ChatRepositoryProtocol.swift in Sources */,
+				103F44E22ED6637F00610258 /* SocketService.swift in Sources */,
+				103F44E32ED6637F00610258 /* SendMessageUseCase.swift in Sources */,
+				103F44E42ED6637F00610258 /* ChatDetailView.swift in Sources */,
+				103F44E52ED6637F00610258 /* Message.swift in Sources */,
+				103F44E62ED6637F00610258 /* FetchChatsUseCase.swift in Sources */,
+				103F44E72ED6637F00610258 /* MessageQueue.swift in Sources */,
+				103F44E82ED6637F00610258 /* ChatRepository.swift in Sources */,
+				103F44E92ED6637F00610258 /* NetworkReachabilityService.swift in Sources */,
+				103F44EA2ED6637F00610258 /* NetworkError.swift in Sources */,
+				103F44C02ED6615B00610258 /* RealTimeChatApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		103F44B52ED6615400610258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YX6LU735FJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		103F44B62ED6615400610258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YX6LU735FJ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		103F44B82ED6615400610258 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX6LU735FJ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RealTimeChat.RealTimeChat;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		103F44B92ED6615400610258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YX6LU735FJ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = RealTimeChat.RealTimeChat;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		103F44A72ED6615300610258 /* Build configuration list for PBXProject "RealTimeChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				103F44B52ED6615400610258 /* Debug */,
+				103F44B62ED6615400610258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		103F44B72ED6615400610258 /* Build configuration list for PBXNativeTarget "RealTimeChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				103F44B82ED6615400610258 /* Debug */,
+				103F44B92ED6615400610258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		103F44EB2ED66B1100610258 /* XCRemoteSwiftPackageReference "swift-websocket-client" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/piesocket/swift-websocket-client.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		103F44EC2ED66B1100610258 /* Channels */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 103F44EB2ED66B1100610258 /* XCRemoteSwiftPackageReference "swift-websocket-client" */;
+			productName = Channels;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 103F44A42ED6615300610258 /* Project object */;
+}
